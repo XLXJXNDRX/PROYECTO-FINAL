@@ -1,3 +1,7 @@
 # PROYECTO-FINAL
+<<<<<<< HEAD
 TRABAJO EN GRUPO 
 Adios amor
+=======
+TRABAJO EN GRUPO  tamos ready
+>>>>>>> 9d36a728298455941fbc90b2b04598af4d1e8992
